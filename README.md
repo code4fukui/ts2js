@@ -5,5 +5,5 @@ ts2js, TypeScript to JavaScript by [deno_emit](https://github.com/denoland/deno_
 ## usage
 
 ```sh
-deno -A https://code4fukui.github.io/ts2js/ts2js.js test.ts
+deno -A ts2js.js test.ts
 ```
